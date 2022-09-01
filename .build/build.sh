@@ -10,3 +10,4 @@ apt-get update
 
 $aptInstall rsync
 apt autoremove -y
+echo -e "Host *\n\tStrictHostKeyChecking no\n\tUserKnownHostsFile=/dev/null\n" >> /etc/ssh/ssh_config
